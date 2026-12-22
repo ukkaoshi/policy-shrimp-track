@@ -92,6 +92,7 @@ def main():
     payload = {"at": a.date + " 08:30", "newCount": added, "facts": facts, "reports": reports}
     json.dump(facts, open(os.path.join(D, "facts.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(reports, open(os.path.join(D, "reports.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(payload, open(os.path.join(D, "ps-data.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     js = "window.__PS_DATA__=" + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n"
     open(os.path.join(D, "ps-data.js"), "w", encoding="utf-8").write(js)
     open(os.path.join(os.path.dirname(ROOT), "ps-data.js"), "w", encoding="utf-8").write(js)  # 发布用同源副本
