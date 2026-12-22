@@ -16,6 +16,7 @@ data/reports.json      页面研报库（构建产物）
 data/ps-data.js        页面直读的同源数据包（构建产物）
 scripts/fetch_daily.py 采集：抓信源→过不收清单→七维动作测试→候选
 scripts/fetch_reports.py 研报采集：中债研报·研究报告/专题报告→消费金融命中门→研报池
+scripts/auto_ingest.py  白名单自动入库：权威域名一手原文→相关性闸门→台账（灰级）
 scripts/build_feed.py  构建：台账+基座→facts.json / ps-data.js，并做校验
 scripts/make_brief.py  产出晨报与红卡（来自 industry-track 技能）
 out/                   晨报、红卡、采集日志、校验报告
@@ -46,6 +47,18 @@ git remote add origin git@github.com:<你的账号>/policy-shrimp-track.git && g
 - **远端**：把 `DATA_URL` 改成 `https://raw.githubusercontent.com/<账号>/<仓库>/main/data/facts.json`。raw 链接带 `Access-Control-Allow-Origin: *`，是少数能在浏览器里直接跨域读取的通道。
 
 两者都读不到时自动回落页面内置库，不会白屏。
+
+## 白名单自动入库（无人值守）
+
+`fetch_daily.py` 产候选 → `auto_ingest.py` 过三道闸门直接写台账 → `build_feed.py` 续编 F 编号进页面事实库，全程无需人工。
+
+| 闸门 | 规则 |
+|---|---|
+| 域名 | 仅 `gov.cn / pbc.gov.cn / nfra.gov.cn / mof.gov.cn / ndrc.gov.cn / stats.gov.cn / pcac.org.cn / china-cba.net / chinabond.com.cn / yindeng.com.cn / sse.com.cn / szse.cn / nifa.org.cn`，媒体与聚合站一律不放 |
+| 相关性 | 标题必须命中消费金融主题词（消费贷、信用卡、分期、助贷、个人贷款、收单、征信、贴息、小额贷款、商业银行、发卡…），出题的货币政策/人工智能类会被挡掉 |
+| 可核验 | 必须能抓到原文页并抽到 30 字以上实质正文；抓不到直接跳过，不写空壳 |
+
+判级：自动入库**一律灰级**，只进台账不占晨报版面；仅当抓到文号（如〔2026〕71号）且标题含「施行/不得超过/停止」等硬约束动词时升橙。**红级与影响、动作两栏留给人判**——这两栏写的是本行该做什么，机器代笔就是编。
 
 ## 研报源边界（截至 2026-12-22 实测）
 

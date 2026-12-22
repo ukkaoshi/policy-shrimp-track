@@ -1,21 +1,21 @@
 采集日 2026-12-22
-候选 22 条（窗口 2 天）
+候选 21 条（窗口 2 天）
 
 [OK] 宏观经济 · 国家统计局 数据发布 命中 0
 [OK] 宏观经济 · 中国人民银行 货币政策与统计数据 命中 1
 [OK] 政策法规 · 中国政府网 政策文件库 命中 0
 [OK] 政策法规 · 金融监管总局 政策发布 命中 0
-[OK] 政策法规 · 财政部 金融司 命中 1
+[SKIP] 政策法规 · 财政部 金融司 URLError: <urlopen error _ssl.c:993: The handshake operation timed out>
 [OK] 政策法规 · 国家发展改革委 政策发布 命中 0
-[SKIP] 消费信贷 · 中国银行业协会 行业动态 URLError: <urlopen error timed out>
-[OK] 消费信贷 · 银登中心 不良贷款转让公告 命中 0
+[SKIP] 消费信贷 · 中国银行业协会 行业动态 URLError: <urlopen error _ssl.c:993: The handshake operation timed out>
+[SKIP] 消费信贷 · 银登中心 不良贷款转让公告 URLError: <urlopen error _ssl.c:993: The handshake operation timed out>
 [OK] 消费信贷 · 上交所 上市银行公告 命中 0
-[SKIP] 信用卡 · 中国支付清算协会 行业数据 HTTPError: HTTP Error 403: Forbidden
+[SKIP] 信用卡 · 中国支付清算协会 行业数据 URLError: <urlopen error _ssl.c:993: The handshake operation timed out>
 [OK] 信用卡 · 中信银行信用卡 分期活动 命中 8
 [OK] 信用卡 · 招商银行信用卡 分期 命中 11
-[SKIP] 信用卡 · 建设银行信用卡 优惠活动 URLError: <urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe lega
+[OK] 信用卡 · 建设银行信用卡 优惠活动 命中 0
 [OK] 信用卡 · 农业银行信用卡 活动 命中 1
 [OK] 支付收单 · 中国人民银行 支付结算 命中 0
-[SKIP] 支付收单 · 中国支付清算协会 自律规范 HTTPError: HTTP Error 403: Forbidden
-[OK] AI赋能 · 金融监管总局 科技监管 命中 0
+[SKIP] 支付收单 · 中国支付清算协会 自律规范 HTTPError: HTTP Error 404: Not Found
+[SKIP] AI赋能 · 金融监管总局 科技监管 URLError: <urlopen error _ssl.c:993: The handshake operation timed out>
 [SKIP] AI赋能 · 中国信通院 人工智能 HTTPError: HTTP Error 412: Precondition Failed

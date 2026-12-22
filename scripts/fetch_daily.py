@@ -15,6 +15,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D, OUT = os.path.join(ROOT, "data"), os.path.join(ROOT, "out")
 UA = {"User-Agent": "Mozilla/5.0 (compatible; PolicyShrimpBot/1.0)"}
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
+REL = ["消费金融", "消费贷", "消费信贷", "信用卡", "分期", "助贷", "个人贷款", "零售信贷",
+       "收单", "商户", "征信", "贴息", "小额贷款", "持牌"]
 RED = ["施行", "停止", "不得超过", "纳入名单", "下调至", "自2026", "自2027", "废止"]
 ORANGE = ["征求意见", "拟", "试点", "调整", "上线", "优化", "发布", "推出", "新增"]
 
@@ -71,7 +73,7 @@ def main():
                 for title, href in p.out:
                     t = norm(title)
                     if any(x in t for x in excl): continue
-                    if not any(x in t for x in hits): continue
+                    if not (any(x in t for x in hits) or any(x in t for x in REL)): continue
                     if href.startswith("/"): href = re.sub(r"^(https?://[^/]+).*", r"\1", src["url"]) + href
                     elif not href.startswith("http"): continue
                     key = t

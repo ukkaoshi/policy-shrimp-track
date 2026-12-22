@@ -25,11 +25,6 @@
           "type": "html"
         },
         {
-          "name": "金融监管总局 政策发布",
-          "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
-          "type": "html"
-        },
-        {
           "name": "财政部 金融司",
           "url": "https://jrs.mof.gov.cn/zhengcefabu/",
           "type": "html"
@@ -37,6 +32,11 @@
         {
           "name": "国家发展改革委 政策发布",
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/",
+          "type": "html"
+        },
+        {
+          "name": "财政部 政策发布（部本级）",
+          "url": "https://www.mof.gov.cn/zhengcefabu/",
           "type": "html"
         }
       ]
@@ -109,11 +109,6 @@
     "AI赋能": {
       "cadence": "监管月/厂商周",
       "sources": [
-        {
-          "name": "金融监管总局 科技监管",
-          "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
-          "type": "html"
-        },
         {
           "name": "中国信通院 人工智能",
           "url": "http://www.caict.ac.cn/kxyj/qwfb/",
@@ -238,5 +233,44 @@
       "节奏": "每周一 08:30 随日更任务执行",
       "口径": "中债研报以债券市场为主，消费金融条目不密集；命中门只放消费金融相邻主题，避免把纯利率债研究混入研报库"
     }
-  ]
+  ],
+  "auto_ingest": {
+    "enabled": true,
+    "whitelist": [
+      "gov.cn",
+      "pbc.gov.cn",
+      "nfra.gov.cn",
+      "mof.gov.cn",
+      "ndrc.gov.cn",
+      "stats.gov.cn",
+      "pcac.org.cn",
+      "china-cba.net",
+      "chinabond.com.cn",
+      "yindeng.com.cn",
+      "sse.com.cn",
+      "szse.cn",
+      "nifa.org.cn"
+    ],
+    "relevance_gate": [
+      "消费金融",
+      "消费贷",
+      "消费信贷",
+      "信用卡",
+      "分期",
+      "助贷",
+      "个人贷款",
+      "零售信贷",
+      "收单",
+      "支付",
+      "商户",
+      "征信",
+      "不良",
+      "贴息",
+      "小额贷款",
+      "商业银行",
+      "发卡"
+    ],
+    "level_policy": "自动入库一律灰级；仅当抓到文号且标题含施行/不得超过等硬约束动词时升橙；红级与影响动作留人判",
+    "note": "金融监管总局官网为 SPA（#/cn/index），列表由 JSON 接口渲染，暂不做直接采集，改走中国政府网转载；域名仍在白名单内"
+  }
 }
