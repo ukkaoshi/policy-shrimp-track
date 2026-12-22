@@ -287,37 +287,44 @@
         {
           "name": "中国人民银行 调查统计司（社融·信贷收支）",
           "url": "https://www.pbc.gov.cn/diaochatongjisi/116219/index.html",
-          "type": "html"
+          "type": "html",
+          "freq": "月"
         },
         {
           "name": "国家统计局 数据发布",
           "url": "https://www.stats.gov.cn/sj/zxfb/",
-          "type": "html"
+          "type": "html",
+          "freq": "月"
         },
         {
           "name": "中国人民银行 货币政策与统计数据",
           "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html",
-          "type": "html"
+          "type": "html",
+          "freq": "月"
         },
         {
           "name": "国务院政策文件库",
           "url": "https://www.gov.cn/zhengce/zuixin/",
-          "type": "html"
+          "type": "html",
+          "freq": "日"
         },
         {
           "name": "财政部 金融司",
           "url": "https://jrs.mof.gov.cn/zhengcefabu/",
-          "type": "html"
+          "type": "html",
+          "freq": "日"
         },
         {
           "name": "国家发展改革委 政策发布",
           "url": "https://www.ndrc.gov.cn/xxgk/zcfb/",
-          "type": "html"
+          "type": "html",
+          "freq": "周"
         },
         {
           "name": "商务部 服务贸易和商贸服务业司",
           "url": "https://fms.mofcom.gov.cn/",
-          "type": "html"
+          "type": "html",
+          "freq": "周"
         }
       ],
       "words": [
@@ -339,7 +346,17 @@
         "以旧换新",
         "服务消费",
         "提振消费",
-        "扩大内需"
+        "扩大内需",
+        "国内生产总值",
+        "GDP",
+        "经济运行",
+        "经济发展",
+        "居民消费价格",
+        "零售总额",
+        "进出口",
+        "短期消费贷",
+        "住户消费贷",
+        "杠杆率"
       ]
     },
     {
@@ -354,42 +371,74 @@
         {
           "name": "金融监管总局（政策法规 · 通知公告 · 行政处罚）",
           "url": "https://www.nfra.gov.cn/",
-          "type": "html"
+          "type": "html",
+          "freq": "日"
         },
         {
           "name": "中国人民银行 条法司与公告",
           "url": "http://www.pbc.gov.cn/tiaofasi/144941/index.html",
-          "type": "html"
+          "type": "html",
+          "freq": "日"
         },
         {
           "name": "中国政府网 政策文件库",
           "url": "https://www.gov.cn/zhengce/zuixin/",
-          "type": "html"
+          "type": "html",
+          "freq": "日"
         },
         {
           "name": "中国支付清算协会 自律规范",
           "url": "https://www.pcac.org.cn/pcac/zlgf/",
-          "type": "html"
+          "type": "html",
+          "freq": "月"
         },
         {
           "name": "中国银行业协会 银行卡专委会",
           "url": "https://www.china-cba.net/",
-          "type": "html"
+          "type": "html",
+          "freq": "月"
         },
         {
           "name": "司法部 规章库",
           "url": "https://www.moj.gov.cn/",
-          "type": "html"
+          "type": "html",
+          "freq": "月"
         },
         {
           "name": "深圳市地方金融管理局",
           "url": "https://jr.sz.gov.cn/",
-          "type": "html"
+          "type": "html",
+          "freq": "周"
         },
         {
           "name": "广东省地方金融管理局",
           "url": "https://gdjr.gd.gov.cn/",
-          "type": "html"
+          "type": "html",
+          "freq": "周"
+        },
+        {
+          "name": "金融监管总局 许可证信息查询（消金/小贷名单与变更）",
+          "url": "https://xkz.nfra.gov.cn/",
+          "type": "官网",
+          "freq": "月"
+        },
+        {
+          "name": "重庆市地方金融管理局（小贷公司名录）",
+          "url": "https://jrjgj.cq.gov.cn/",
+          "type": "官网",
+          "freq": "月"
+        },
+        {
+          "name": "上海市地方金融管理局（小贷与地方金融组织名录）",
+          "url": "https://jrj.sh.gov.cn/",
+          "type": "官网",
+          "freq": "月"
+        },
+        {
+          "name": "北京市委金融办（地方金融组织名录）",
+          "url": "https://jrj.beijing.gov.cn/",
+          "type": "官网",
+          "freq": "月"
         }
       ],
       "words": [
@@ -414,7 +463,10 @@
         "消费者权益保护",
         "行政处罚",
         "罚没",
-        "责令整改"
+        "责令整改",
+        "金融支持消费",
+        "消费贷产品",
+        "产品汇编"
       ]
     },
     {
@@ -427,54 +479,250 @@
       "dest": "03 同业段 / 机构画像",
       "sources": [
         {
-          "name": "18 家卡中心官网（产品 · 费率 · 权益）",
+          "name": "工商银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://www.icbc.com.cn/ICBC/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "农业银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://www.abchina.com/cn/CreditCard/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "中国银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://www.boc.cn/bcservice/bc2/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "建设银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://creditcard.ccb.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "交通银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://creditcard.bankcomm.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "邮储银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://www.psbc.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "招商银行信用卡（产品 · 分期 · 费率 · 协议）",
           "url": "https://cc.cmbchina.com/",
-          "type": "html"
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "中信银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://creditcard.ecitic.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "浦发银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://ccc.spdb.com.cn/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "兴业银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://creditcard.cib.com.cn/index.html",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "民生银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://creditcard.cmbc.com.cn/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "光大银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://xyk.cebbank.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "华夏银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://creditcard.hxb.com.cn/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "广发银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://card.cgbchina.com.cn/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "平安银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://creditcard.pingan.com/index.shtml",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "浙商银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://www.czbank.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "恒丰银行信用卡（产品 · 分期 · 费率 · 协议 · 反爬需人工）",
+          "url": "https://www.hfbank.com.cn/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "渤海银行信用卡（产品 · 分期 · 费率 · 协议）",
+          "url": "https://www.cbhb.com.cn/",
+          "type": "官网",
+          "freq": "周"
         },
         {
           "name": "上市银行公告 · 上交所",
           "url": "http://www.sse.com.cn/disclosure/listedinfo/announcement/",
-          "type": "html"
+          "type": "官网",
+          "freq": "季"
         },
         {
           "name": "上市银行公告 · 深交所",
           "url": "https://www.szse.cn/disclosure/listed/notice/",
-          "type": "html"
+          "type": "官网",
+          "freq": "季"
         },
         {
           "name": "中国银行业协会 行业动态",
           "url": "https://www.china-cba.net/Index/lists/catid/31.html",
-          "type": "html"
+          "type": "官网",
+          "freq": "周"
         },
         {
           "name": "银登中心 不良贷款转让公告",
           "url": "https://www.yindeng.com.cn/",
-          "type": "html"
+          "type": "官网",
+          "freq": "月"
         },
         {
           "name": "中国支付清算协会 行业数据",
           "url": "https://www.pcac.org.cn/pcac/xyjj/xysj/",
-          "type": "html"
+          "type": "官网",
+          "freq": "月"
         },
         {
           "name": "移动支付网",
           "url": "https://www.mpaypass.com.cn/",
-          "type": "媒体"
+          "type": "媒体",
+          "freq": "日"
         },
         {
           "name": "未央网",
           "url": "https://www.weiyangx.com/",
-          "type": "媒体"
+          "type": "媒体",
+          "freq": "日"
         },
         {
           "name": "中国信通院 人工智能",
           "url": "http://www.caict.ac.cn/kxyj/qwfb/",
-          "type": "html"
+          "type": "官网",
+          "freq": "月"
         },
         {
           "name": "火山引擎 行业方案",
           "url": "https://www.volcengine.com/",
-          "type": "厂商"
+          "type": "厂商",
+          "freq": "周"
+        },
+        {
+          "name": "招联消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.mucfc.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "马上消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.msxf.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "中邮消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.youcash.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "北银消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.bobcfc.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "平安消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.pacfc.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "湖北消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.hubeicfc.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "河北幸福消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.happycfc.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "天津京东消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.jdcfc.cn/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "锦程消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.jccfc.com",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "长银消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.cycfc.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "唯品富邦消费金融（产品 · 利率 · 财报）",
+          "url": "https://www.vipfc.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "中银消费金融（产品 · 利率 · 财报 · 反爬需人工）",
+          "url": "https://www.boccfc.cn/",
+          "type": "官网·人工",
+          "freq": "周"
+        },
+        {
+          "name": "苏银凯基消费金融（产品 · 利率 · 财报 · 反爬需人工）",
+          "url": "https://www.sykcfc.cn",
+          "type": "官网·人工",
+          "freq": "周"
+        },
+        {
+          "name": "北京阳光消费金融（产品 · 利率 · 财报 · 反爬需人工）",
+          "url": "https://www.cebscf.com/",
+          "type": "官网·人工",
+          "freq": "周"
         }
       ],
       "words": [
@@ -497,7 +745,18 @@
         "大模型",
         "智能体",
         "AI 客服",
-        "降本增效"
+        "降本增效",
+        "上市银行",
+        "个人贷款规模",
+        "ABS",
+        "不良转让",
+        "不良风险",
+        "发卡量",
+        "净利润",
+        "消金公司",
+        "缩表",
+        "扩表",
+        "消金"
       ]
     },
     {
@@ -510,34 +769,112 @@
       "dest": "04 定价段 / 价格对照表",
       "sources": [
         {
-          "name": "18 家卡中心 分期专区",
-          "url": "https://creditcard.ecitic.com/",
-          "type": "html"
+          "name": "六大行 分期与费率专区（示例：建行信用卡-分期）",
+          "url": "https://creditcard.ccb.com/",
+          "type": "官网·人工核对",
+          "freq": "周"
         },
         {
-          "name": "18 家卡中心 费率说明页",
+          "name": "股份制银行 分期与费率专区（示例：招商信用卡-分期）",
           "url": "https://cc.cmbchina.com/",
-          "type": "html"
+          "type": "官网·人工核对",
+          "freq": "周"
         },
         {
           "name": "银联 卡组织费率与权益",
           "url": "https://www.unionpay.com/",
-          "type": "html"
+          "type": "官网",
+          "freq": "月"
         },
         {
           "name": "互联网金融协会 助贷与增信披露",
           "url": "https://www.nifa.org.cn/",
-          "type": "html"
+          "type": "官网",
+          "freq": "月"
         },
         {
           "name": "平台分期价格（花呗/白条/美团月付/抖音月付/先用后付）",
           "url": "https://www.alipay.com/",
-          "type": "人工"
+          "type": "人工",
+          "freq": "周"
         },
         {
           "name": "探针账号实测（自有卡＋他行卡）",
           "url": "https://creditcard.ccb.com/",
-          "type": "人工"
+          "type": "人工",
+          "freq": "月"
+        },
+        {
+          "name": "京东白条 · 京东金条（京东金融）",
+          "url": "https://jr.jd.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "花呗（支付宝产品页）",
+          "url": "https://render.alipay.com/p/z/huabei-product-online/huabei-pc.html",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "借呗（支付宝 App 内，人工查看）",
+          "url": "https://www.alipay.com/",
+          "type": "人工",
+          "freq": "周"
+        },
+        {
+          "name": "美团借钱 · 美团月付（App 内，人工查看）",
+          "url": "https://www.meituan.com/",
+          "type": "人工",
+          "freq": "周"
+        },
+        {
+          "name": "抖音月付 · 放心借（抖音支付）",
+          "url": "https://pay.douyin.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "携程金融 拿去花 · 借去花",
+          "url": "https://jr.ctrip.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "去哪儿金融（与携程金融同一入口）",
+          "url": "https://jr.ctrip.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "度小满 有钱花",
+          "url": "https://www.duxiaoman.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "奇富借条（原 360 借条）",
+          "url": "https://www.360jie.com.cn/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "分期乐（乐信）",
+          "url": "https://www.fenqile.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "小赢卡贷（小赢普惠）",
+          "url": "https://www.xiaoying.com/",
+          "type": "官网",
+          "freq": "周"
+        },
+        {
+          "name": "拍拍贷（信也科技）",
+          "url": "https://www.ppdai.com/",
+          "type": "官网",
+          "freq": "月"
         }
       ],
       "words": [
@@ -557,7 +894,9 @@
         "最低还款",
         "分期通",
         "现金分期",
-        "账单分期"
+        "账单分期",
+        "日利率",
+        "透支利率"
       ]
     },
     {
@@ -570,34 +909,40 @@
       "dest": "05 营销段 / 活动日历",
       "sources": [
         {
-          "name": "18 家卡中心 活动专区",
-          "url": "https://creditcard.ccb.com/",
-          "type": "html"
-        },
-        {
-          "name": "六大行信用卡官方微信",
+          "name": "六大行 活动专区（示例：农行信用卡-活动）",
           "url": "https://www.abchina.com/cn/CreditCard/",
-          "type": "公众号"
+          "type": "官网",
+          "freq": "周"
         },
         {
-          "name": "股份行信用卡官方微信",
+          "name": "股份制银行 活动专区（示例：中信信用卡-活动）",
           "url": "https://creditcard.ecitic.com/",
-          "type": "公众号"
+          "type": "官网",
+          "freq": "周"
         },
         {
           "name": "卡组织权益与联名卡",
           "url": "https://www.unionpay.com/",
-          "type": "html"
+          "type": "官网",
+          "freq": "月"
         },
         {
           "name": "平台开放平台 营销与流量位公告",
           "url": "https://open.alipay.com/",
-          "type": "html"
+          "type": "官网",
+          "freq": "月"
         },
         {
           "name": "巨量引擎 金融行业招商",
           "url": "https://open.oceanengine.com/",
-          "type": "厂商"
+          "type": "厂商",
+          "freq": "月"
+        },
+        {
+          "name": "卡中心官方微信（18 家，认认证主体）",
+          "url": "https://creditcard.cmbc.com.cn/",
+          "type": "公众号",
+          "freq": "日"
         }
       ],
       "words": [
@@ -617,12 +962,15 @@
         "名额",
         "到期",
         "限时",
-        "开卡礼"
+        "开卡礼",
+        "让利",
+        "达标奖励",
+        "卡贷同申"
       ]
     }
   ],
   "tracks_updated": "2026-12-22",
-  "tracks_note": "5 条主线是同业智能调研的归位规则：与 6 大类业务模块共用同一份信源池，一条通道可同时服务两条主线；主线只决定这条信息该进哪一段，不做判断。",
+  "tracks_note": "5 条主线是同业智能调研的归位规则：与 6 大类业务模块共用同一份信源池；卡中心、持牌消金、互联网平台产品页逐家单列，一条通道可同时服务两条主线。",
   "pool": {
     "note": "政策虾四能力共用一份事实池：原文一次入库，条目同时带 6 大类业务模块与 5 条调研主线两套标签；各能力只在自己的规则下取用，互不覆盖。",
     "updated": "2026-12-22",
