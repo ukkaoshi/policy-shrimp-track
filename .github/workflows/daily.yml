@@ -1,0 +1,34 @@
+name: 政策虾·同业跟踪日更
+
+on:
+  schedule:
+    - cron: "30 0 * * *"      # UTC 00:30 = 北京时间 08:30
+  workflow_dispatch:           # 手动触发（页面「按需调研」也可走 repository_dispatch）
+  repository_dispatch:
+    types: [research]
+
+permissions:
+  contents: write
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: 采集候选（六模块信源 + 七维动作测试）
+        run: python3 scripts/fetch_daily.py || true
+      - name: 采集研报源（中债研报·研究报告/专题报告）
+        run: python3 scripts/fetch_reports.py || true
+      - name: 生成页面数据源
+        run: python3 scripts/build_feed.py
+      - name: 生成晨报与红卡
+        run: python3 scripts/make_brief.py --ledger data/ledger.csv --date "$(TZ=Asia/Shanghai date +%F)" --outdir out
+      - name: 提交
+        run: |
+          git config user.name  "policy-shrimp-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data out
+          git diff --cached --quiet || git commit -m "chore: 日更 $(TZ=Asia/Shanghai date +%F) 事实库/研报库与晨报"
+          git push

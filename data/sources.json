@@ -1,0 +1,242 @@
+{
+  "updated": "2026-12-22",
+  "modules": {
+    "宏观经济": {
+      "cadence": "政策每日/数据月季",
+      "sources": [
+        {
+          "name": "国家统计局 数据发布",
+          "url": "https://www.stats.gov.cn/sj/zxfb/",
+          "type": "html"
+        },
+        {
+          "name": "中国人民银行 货币政策与统计数据",
+          "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html",
+          "type": "html"
+        }
+      ]
+    },
+    "政策法规": {
+      "cadence": "每日",
+      "sources": [
+        {
+          "name": "中国政府网 政策文件库",
+          "url": "https://www.gov.cn/zhengce/zuixin/",
+          "type": "html"
+        },
+        {
+          "name": "金融监管总局 政策发布",
+          "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
+          "type": "html"
+        },
+        {
+          "name": "财政部 金融司",
+          "url": "https://jrs.mof.gov.cn/zhengcefabu/",
+          "type": "html"
+        },
+        {
+          "name": "国家发展改革委 政策发布",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/",
+          "type": "html"
+        }
+      ]
+    },
+    "消费信贷": {
+      "cadence": "动态每日/财报季",
+      "sources": [
+        {
+          "name": "中国银行业协会 行业动态",
+          "url": "https://www.china-cba.net/Index/lists/catid/31.html",
+          "type": "html"
+        },
+        {
+          "name": "银登中心 不良贷款转让公告",
+          "url": "https://www.yindeng.com.cn/",
+          "type": "html"
+        },
+        {
+          "name": "上交所 上市银行公告",
+          "url": "http://www.sse.com.cn/disclosure/listedinfo/announcement/",
+          "type": "html"
+        }
+      ]
+    },
+    "信用卡": {
+      "cadence": "官网周/官号日/财报季",
+      "sources": [
+        {
+          "name": "中国支付清算协会 行业数据",
+          "url": "https://www.pcac.org.cn/pcac/xyjj/xysj/",
+          "type": "html"
+        },
+        {
+          "name": "中信银行信用卡 分期活动",
+          "url": "https://creditcard.ecitic.com/",
+          "type": "html"
+        },
+        {
+          "name": "招商银行信用卡 分期",
+          "url": "https://cc.cmbchina.com/",
+          "type": "html"
+        },
+        {
+          "name": "建设银行信用卡 优惠活动",
+          "url": "https://creditcard.ccb.com/",
+          "type": "html"
+        },
+        {
+          "name": "农业银行信用卡 活动",
+          "url": "https://www.abchina.com/cn/CreditCard/",
+          "type": "html"
+        }
+      ]
+    },
+    "支付收单": {
+      "cadence": "规则月/机构周",
+      "sources": [
+        {
+          "name": "中国人民银行 支付结算",
+          "url": "http://www.pbc.gov.cn/zhengwugongkai/4081330/4081344/index.html",
+          "type": "html"
+        },
+        {
+          "name": "中国支付清算协会 自律规范",
+          "url": "https://www.pcac.org.cn/pcac/zlgf/",
+          "type": "html"
+        }
+      ]
+    },
+    "AI赋能": {
+      "cadence": "监管月/厂商周",
+      "sources": [
+        {
+          "name": "金融监管总局 科技监管",
+          "url": "https://www.nfra.gov.cn/cn/view/pages/index/index.html",
+          "type": "html"
+        },
+        {
+          "name": "中国信通院 人工智能",
+          "url": "http://www.caict.ac.cn/kxyj/qwfb/",
+          "type": "html"
+        }
+      ]
+    }
+  },
+  "hit_words": {
+    "政策法规": [
+      "管理办法",
+      "通知",
+      "规定",
+      "不得超过",
+      "施行",
+      "细则",
+      "征求意见",
+      "规范"
+    ],
+    "宏观经济": [
+      "社零",
+      "社会消费品零售",
+      "居民消费",
+      "促消费",
+      "货币政策",
+      "金融运行"
+    ],
+    "消费信贷": [
+      "消费贷",
+      "消费金融",
+      "助贷",
+      "联合贷",
+      "个人贷款",
+      "不良率",
+      "ABS"
+    ],
+    "信用卡": [
+      "信用卡",
+      "分期",
+      "账单分期",
+      "现金分期",
+      "发卡量",
+      "透支余额",
+      "免息",
+      "满减"
+    ],
+    "支付收单": [
+      "收单",
+      "受理",
+      "清算",
+      "商户",
+      "条码支付",
+      "刷卡手续费"
+    ],
+    "AI赋能": [
+      "人工智能",
+      "大模型",
+      "智能风控",
+      "算法",
+      "AI"
+    ]
+  },
+  "exclude_words": [
+    "培训班",
+    "研修班",
+    "论坛",
+    "峰会",
+    "沙龙",
+    "征文",
+    "评选",
+    "招标",
+    "中标",
+    "供应商入库",
+    "停机维护",
+    "机房搬迁",
+    "任免",
+    "招聘",
+    "迁址",
+    "营业时间",
+    "客服电话",
+    "会员变更",
+    "退会",
+    "换届",
+    "抽奖",
+    "签到",
+    "代言"
+  ],
+  "report_sources": [
+    {
+      "name": "中国债券信息网·中债研报",
+      "kind": "研报源",
+      "columns": [
+        {
+          "名": "研究报告",
+          "url": "https://www.chinabond.com.cn/yjfx/yjfx_zzyb/zzyb_yjbg/"
+        },
+        {
+          "名": "专题报告",
+          "url": "https://www.chinabond.com.cn/yjfx/yjfx_zzyb/zzyb_ztbg_ath/"
+        }
+      ],
+      "命中词": [
+        "消费金融",
+        "消费贷",
+        "消费信贷",
+        "信用卡",
+        "普惠金融",
+        "小额贷款",
+        "个人贷款",
+        "零售信贷",
+        "分期",
+        "助贷",
+        "汽车金融",
+        "资产证券化",
+        "ABS"
+      ],
+      "取数": [
+        "栏目分页 index.html / index_N.html 全量翻页",
+        "详情页取专辑目录作为摘要",
+        "按链接去重，落 data/reports_pool.csv"
+      ],
+      "节奏": "每周一 08:30 随日更任务执行",
+      "口径": "中债研报以债券市场为主，消费金融条目不密集；命中门只放消费金融相邻主题，避免把纯利率债研究混入研报库"
+    }
+  ]
+}
