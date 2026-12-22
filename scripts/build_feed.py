@@ -13,7 +13,7 @@
  5. 页面数据源始终可被页面 script 直读（同源，无需跨域）。
 """
 import argparse, csv, json, os, re, sys
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, "data")
@@ -33,7 +33,7 @@ def pick_num(text):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--date", default=date.today().isoformat())
+    ap.add_argument("--date", default=datetime.now(timezone(timedelta(hours=8))).date().isoformat())
     a = ap.parse_args()
 
     facts = load_json("base_facts.json")
