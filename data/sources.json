@@ -271,6 +271,463 @@
       "发卡"
     ],
     "level_policy": "自动入库一律灰级；仅当抓到文号且标题含施行/不得超过等硬约束动词时升橙；红级与影响动作留人判",
-    "note": "金融监管总局官网为 SPA（#/cn/index），列表由 JSON 接口渲染，暂不做直接采集，改走中国政府网转载；域名仍在白名单内"
+    "note": "金融监管总局官网为 SPA（#/cn/index），列表由 JSON 接口渲染，暂不做直接采集，改走中国政府网转载；域名仍在白名单内",
+    "tag_note": "自动入库条目同时打两套标签：6 大类业务模块（供行业动态跟踪取用）+ 5 条调研主线（供同业智能调研归位）；两套标签都只做归位，不影响级别判定"
+  },
+  "tracks": [
+    {
+      "key": "macro",
+      "name": "宏观经济与消费信贷环境",
+      "en": "MACRO",
+      "cadence": "数据月更，政策每日",
+      "in": "社融与住户贷款、社零与居民收支、CPI 与政策利率、财政贴息与促消费资金",
+      "out": "楼市股市行情、纯学术测算、区域招商政策",
+      "dest": "01 环境段 / 指标墙底稿",
+      "sources": [
+        {
+          "name": "中国人民银行 调查统计司（社融·信贷收支）",
+          "url": "https://www.pbc.gov.cn/diaochatongjisi/116219/index.html",
+          "type": "html"
+        },
+        {
+          "name": "国家统计局 数据发布",
+          "url": "https://www.stats.gov.cn/sj/zxfb/",
+          "type": "html"
+        },
+        {
+          "name": "中国人民银行 货币政策与统计数据",
+          "url": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/index.html",
+          "type": "html"
+        },
+        {
+          "name": "国务院政策文件库",
+          "url": "https://www.gov.cn/zhengce/zuixin/",
+          "type": "html"
+        },
+        {
+          "name": "财政部 金融司",
+          "url": "https://jrs.mof.gov.cn/zhengcefabu/",
+          "type": "html"
+        },
+        {
+          "name": "国家发展改革委 政策发布",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/",
+          "type": "html"
+        },
+        {
+          "name": "商务部 服务贸易和商贸服务业司",
+          "url": "https://fms.mofcom.gov.cn/",
+          "type": "html"
+        }
+      ],
+      "words": [
+        "社会消费品零售",
+        "社零",
+        "居民人均消费支出",
+        "住户贷款",
+        "住户消费贷款",
+        "短期消费贷款",
+        "中长期消费贷款",
+        "社会融资规模",
+        "人民币贷款",
+        "LPR",
+        "政策利率",
+        "降准",
+        "降息",
+        "CPI",
+        "财政贴息",
+        "以旧换新",
+        "服务消费",
+        "提振消费",
+        "扩大内需"
+      ]
+    },
+    {
+      "key": "policy",
+      "name": "行业政策与监管",
+      "en": "POLICY",
+      "cadence": "每日，文件级",
+      "in": "会改变产品形态、定价、额度、催收与数据做法的规章、规范性文件、自律规则与处罚",
+      "out": "观点解读稿、失效文件转发、未发布传闻、纯宏观定调",
+      "dest": "02 政策段 / 政策卡片回链",
+      "sources": [
+        {
+          "name": "金融监管总局（政策法规 · 通知公告 · 行政处罚）",
+          "url": "https://www.nfra.gov.cn/",
+          "type": "html"
+        },
+        {
+          "name": "中国人民银行 条法司与公告",
+          "url": "http://www.pbc.gov.cn/tiaofasi/144941/index.html",
+          "type": "html"
+        },
+        {
+          "name": "中国政府网 政策文件库",
+          "url": "https://www.gov.cn/zhengce/zuixin/",
+          "type": "html"
+        },
+        {
+          "name": "中国支付清算协会 自律规范",
+          "url": "https://www.pcac.org.cn/pcac/zlgf/",
+          "type": "html"
+        },
+        {
+          "name": "中国银行业协会 银行卡专委会",
+          "url": "https://www.china-cba.net/",
+          "type": "html"
+        },
+        {
+          "name": "司法部 规章库",
+          "url": "https://www.moj.gov.cn/",
+          "type": "html"
+        },
+        {
+          "name": "深圳市地方金融管理局",
+          "url": "https://jr.sz.gov.cn/",
+          "type": "html"
+        },
+        {
+          "name": "广东省地方金融管理局",
+          "url": "https://gdjr.gd.gov.cn/",
+          "type": "html"
+        }
+      ],
+      "words": [
+        "管理办法",
+        "实施细则",
+        "通知",
+        "公告",
+        "征求意见",
+        "规范",
+        "明示",
+        "综合融资成本",
+        "年化利率",
+        "授信额度",
+        "不得超过",
+        "应当",
+        "施行",
+        "过渡期",
+        "助贷",
+        "联合贷款",
+        "催收",
+        "数据合规",
+        "消费者权益保护",
+        "行政处罚",
+        "罚没",
+        "责令整改"
+      ]
+    },
+    {
+      "key": "corp",
+      "name": "同业公司动态",
+      "en": "PEERS",
+      "cadence": "官号日，官网周，财报季",
+      "in": "卡中心与主要消金、助贷机构的经营动作：发卡、交易额、余额、不良、组织人事、科技投入",
+      "out": "产品价格（归定价）、活动（归营销）、监管文件（归政策）",
+      "dest": "03 同业段 / 机构画像",
+      "sources": [
+        {
+          "name": "18 家卡中心官网（产品 · 费率 · 权益）",
+          "url": "https://cc.cmbchina.com/",
+          "type": "html"
+        },
+        {
+          "name": "上市银行公告 · 上交所",
+          "url": "http://www.sse.com.cn/disclosure/listedinfo/announcement/",
+          "type": "html"
+        },
+        {
+          "name": "上市银行公告 · 深交所",
+          "url": "https://www.szse.cn/disclosure/listed/notice/",
+          "type": "html"
+        },
+        {
+          "name": "中国银行业协会 行业动态",
+          "url": "https://www.china-cba.net/Index/lists/catid/31.html",
+          "type": "html"
+        },
+        {
+          "name": "银登中心 不良贷款转让公告",
+          "url": "https://www.yindeng.com.cn/",
+          "type": "html"
+        },
+        {
+          "name": "中国支付清算协会 行业数据",
+          "url": "https://www.pcac.org.cn/pcac/xyjj/xysj/",
+          "type": "html"
+        },
+        {
+          "name": "移动支付网",
+          "url": "https://www.mpaypass.com.cn/",
+          "type": "媒体"
+        },
+        {
+          "name": "未央网",
+          "url": "https://www.weiyangx.com/",
+          "type": "媒体"
+        },
+        {
+          "name": "中国信通院 人工智能",
+          "url": "http://www.caict.ac.cn/kxyj/qwfb/",
+          "type": "html"
+        },
+        {
+          "name": "火山引擎 行业方案",
+          "url": "https://www.volcengine.com/",
+          "type": "厂商"
+        }
+      ],
+      "words": [
+        "年报",
+        "半年报",
+        "季报",
+        "信用卡中心",
+        "消费金融公司",
+        "助贷",
+        "不良率",
+        "不良贷款",
+        "新发卡",
+        "交易额",
+        "贷款余额",
+        "组织架构",
+        "人事",
+        "增资",
+        "开业",
+        "关停",
+        "大模型",
+        "智能体",
+        "AI 客服",
+        "降本增效"
+      ]
+    },
+    {
+      "key": "pricing",
+      "name": "产品与定价",
+      "en": "PRICING",
+      "cadence": "周度巡检，月度复盘",
+      "in": "分期期数、费率与年化、额度、免息与贴息、提前还款与违约金、平台分期价格",
+      "out": "活动赠品、权益名单、监管条文",
+      "dest": "04 定价段 / 价格对照表",
+      "sources": [
+        {
+          "name": "18 家卡中心 分期专区",
+          "url": "https://creditcard.ecitic.com/",
+          "type": "html"
+        },
+        {
+          "name": "18 家卡中心 费率说明页",
+          "url": "https://cc.cmbchina.com/",
+          "type": "html"
+        },
+        {
+          "name": "银联 卡组织费率与权益",
+          "url": "https://www.unionpay.com/",
+          "type": "html"
+        },
+        {
+          "name": "互联网金融协会 助贷与增信披露",
+          "url": "https://www.nifa.org.cn/",
+          "type": "html"
+        },
+        {
+          "name": "平台分期价格（花呗/白条/美团月付/抖音月付/先用后付）",
+          "url": "https://www.alipay.com/",
+          "type": "人工"
+        },
+        {
+          "name": "探针账号实测（自有卡＋他行卡）",
+          "url": "https://creditcard.ccb.com/",
+          "type": "人工"
+        }
+      ],
+      "words": [
+        "年化利率",
+        "综合融资成本",
+        "分期费率",
+        "手续费",
+        "期数",
+        "首付比例",
+        "免息",
+        "贴息",
+        "额度",
+        "定价",
+        "息费",
+        "违约金",
+        "提前还款",
+        "最低还款",
+        "分期通",
+        "现金分期",
+        "账单分期"
+      ]
+    },
+    {
+      "key": "mkt",
+      "name": "营销活动",
+      "en": "CAMPAIGN",
+      "cadence": "活动页周度，官号每日",
+      "in": "立减、满减、返现、多倍积分、分期红包与免息券、联名卡与首绑拉新",
+      "out": "定价结构与费率、监管文件",
+      "dest": "05 营销段 / 活动日历",
+      "sources": [
+        {
+          "name": "18 家卡中心 活动专区",
+          "url": "https://creditcard.ccb.com/",
+          "type": "html"
+        },
+        {
+          "name": "六大行信用卡官方微信",
+          "url": "https://www.abchina.com/cn/CreditCard/",
+          "type": "公众号"
+        },
+        {
+          "name": "股份行信用卡官方微信",
+          "url": "https://creditcard.ecitic.com/",
+          "type": "公众号"
+        },
+        {
+          "name": "卡组织权益与联名卡",
+          "url": "https://www.unionpay.com/",
+          "type": "html"
+        },
+        {
+          "name": "平台开放平台 营销与流量位公告",
+          "url": "https://open.alipay.com/",
+          "type": "html"
+        },
+        {
+          "name": "巨量引擎 金融行业招商",
+          "url": "https://open.oceanengine.com/",
+          "type": "厂商"
+        }
+      ],
+      "words": [
+        "立减",
+        "满减",
+        "返现",
+        "积分",
+        "多倍积分",
+        "分期红包",
+        "免息券",
+        "权益",
+        "联名卡",
+        "首绑",
+        "拉新",
+        "促活",
+        "活动",
+        "名额",
+        "到期",
+        "限时",
+        "开卡礼"
+      ]
+    }
+  ],
+  "tracks_updated": "2026-12-22",
+  "tracks_note": "5 条主线是同业智能调研的归位规则：与 6 大类业务模块共用同一份信源池，一条通道可同时服务两条主线；主线只决定这条信息该进哪一段，不做判断。",
+  "pool": {
+    "note": "政策虾四能力共用一份事实池：原文一次入库，条目同时带 6 大类业务模块与 5 条调研主线两套标签；各能力只在自己的规则下取用，互不覆盖。",
+    "updated": "2026-12-22",
+    "capabilities": [
+      {
+        "key": "policy",
+        "name": "政策智能检索",
+        "takes": "政策原文与条款",
+        "rule": "按发文机关、效力层级、期限带与条款主题定位；只做原文检索与条款摘录，不出判断",
+        "counts": [
+          [
+            "信源",
+            "12"
+          ],
+          [
+            "政策条目",
+            "1,648"
+          ],
+          [
+            "全文精读",
+            "33"
+          ],
+          [
+            "主题维度",
+            "8"
+          ]
+        ],
+        "out": "政策卡片、条款引用"
+      },
+      {
+        "key": "track",
+        "name": "行业动态跟踪",
+        "takes": "事件与动作",
+        "rule": "6 大业务模块 × 7 维动作闸门，命中即分级（红/橙/黄/灰），只收会改变做法的动作",
+        "counts": [
+          [
+            "信源",
+            "49"
+          ],
+          [
+            "模块",
+            "6"
+          ],
+          [
+            "巡检班次",
+            "7"
+          ],
+          [
+            "台账",
+            "32"
+          ]
+        ],
+        "out": "晨报、分钟级推送"
+      },
+      {
+        "key": "data",
+        "name": "同业数据分析",
+        "takes": "指标与口径",
+        "rule": "按指标口径取数并与央行统计调查司月更对齐；只认口径与统计期，不做估算",
+        "counts": [
+          [
+            "指标组",
+            "6"
+          ],
+          [
+            "指标",
+            "30"
+          ],
+          [
+            "机构",
+            "18"
+          ],
+          [
+            "频度",
+            "月"
+          ]
+        ],
+        "out": "指标墙、机构横评"
+      },
+      {
+        "key": "research",
+        "name": "同业智能调研",
+        "takes": "主线归位与成稿",
+        "rule": "5 条主线归位 → 抽实体 → 事实入库 → 拉平可比口径 → 九段成稿",
+        "counts": [
+          [
+            "信源",
+            "168"
+          ],
+          [
+            "事实",
+            "73"
+          ],
+          [
+            "研报",
+            "41"
+          ],
+          [
+            "成稿",
+            "22"
+          ]
+        ],
+        "out": "成册报告、一句话出稿"
+      }
+    ],
+    "handoff": "链路是单向的：政策检索出原文与条款，动态跟踪出动作，数据分析出口径，调研侧只做归位与成稿；一条事实进池后，四个能力的口径与版本号必须一致，出现分歧以池内原文为准。"
   }
 }
