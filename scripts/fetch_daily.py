@@ -60,6 +60,19 @@ def judge(title):
     return "灰"
 
 
+TRACKS = [("宏观经济与消费信贷环境", ["社零", "社会消费品零售", "住户贷款", "住户", "短期消费贷款", "社融", "LPR", "降息", "降准", "CPI", "财政贴息", "以旧换新", "提振消费", "扩大内需"]),
+          ("行业政策与监管", ["办法", "规定", "通知", "细则", "规范", "征求意见", "明示", "综合融资成本", "不得超过", "施行", "助贷", "催收", "处罚"]),
+          ("同业公司动态", ["年报", "半年报", "季报", "信用卡中心", "消费金融公司", "不良率", "发卡", "交易额", "贷款余额", "增资", "大模型"]),
+          ("产品与定价", ["年化利率", "分期费率", "手续费", "期数", "额度", "定价", "息费", "违约金", "提前还款", "现金分期", "账单分期"]),
+          ("营销活动", ["立减", "满减", "返现", "积分", "分期红包", "免息券", "权益", "联名卡", "首绑", "开卡礼", "限时"])]
+
+
+def track_of(text):
+    for name, kws in TRACKS:
+        if any(k in text for k in kws): return name
+    return ""
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--window", type=int, default=2); a = ap.parse_args()
     cfg = json.load(open(os.path.join(D, "sources.json"), encoding="utf-8"))
@@ -78,7 +91,7 @@ def main():
                     elif not href.startswith("http"): continue
                     key = t
                     if key in cands: continue
-                    cands[key] = {"日期": date.today().isoformat(), "模块": mod, "建议级别": judge(t),
+                    cands[key] = {"日期": date.today().isoformat(), "模块": mod, "主线": track_of(t), "建议级别": judge(t),
                                   "标题": t, "链接": href, "来源": src["name"], "来源类型": "官网"}
                     n += 1
                 log.append(f"[OK] {mod} · {src['name']} 命中 {n}")
@@ -86,7 +99,7 @@ def main():
                 log.append(f"[SKIP] {mod} · {src['name']} {type(e).__name__}: {str(e)[:70]}")
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(D, "candidates.csv"), "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["日期", "模块", "建议级别", "标题", "链接", "来源", "来源类型"])
+        w = csv.DictWriter(f, fieldnames=["日期", "模块", "主线", "建议级别", "标题", "链接", "来源", "来源类型"])
         w.writeheader()
         for v in sorted(cands.values(), key=lambda x: (x["日期"], x["模块"]), reverse=True): w.writerow(v)
     head = [f"采集日 {date.today().isoformat()}", f"候选 {len(cands)} 条（窗口 {a.window} 天）", ""]
