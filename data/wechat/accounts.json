@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "accounts": [
   {
    "name": "工银信用卡",
@@ -1056,70 +1056,191 @@
  ],
  "rules_version": "v1.4",
  "last_run": {
-  "date": "2026-12-24",
-  "shift": "23:54",
+  "date": "2026-12-25",
+  "shift": "07:56",
   "shift_type": "P1",
   "status": "one_verified_original_out_of_window_gate_blocked_high_value_unverified_logged",
-  "channel": "WorkBuddy built-in WebSearch (web) + WebFetch only; AgentEarth and all paid/external tools disabled",
-  "searches_total": 14,
-  "searches_event_first": 5,
+  "channel": "WorkBuddy built-in WebSearch (web+article) + WebFetch only; AgentEarth and all paid/external tools disabled",
+  "searches_total": 15,
+  "searches_event_first": 6,
   "searches_cluster_rotation": 5,
   "searches_original_recovery": 4,
-  "webfetch_calls": 5,
+  "webfetch_calls": 3,
   "webfetch_failures": 0,
   "search_queries": {
    "event_first": [
-    "site:nfra.gov.cn 2026年12月24日 信用卡 消费金融 行政处罚 通报",
-    "site:pbc.gov.cn 2026年12月24日 支付 信用卡 征信 利率",
-    "site:mof.gov.cn 2026年12月 消费金融 分期 贴息 通知",
-    "\"信用卡中心\" 罚款 OR 罚单 2026年12月24日",
-    "信用卡分期 费率调整 OR 下线 OR 贴息 2026年12月24日"
+    "site:nfra.gov.cn 2026年12月25日 信用卡 消费金融 行政处罚 通报",
+    "site:pbc.gov.cn 2026年12月 支付 信用卡 利率 LPR 公告",
+    "site:nifa.org.cn OR site:mof.gov.cn 2026年12月 信用卡 分期 贴息 消费金融",
+    "\"信用卡中心\" 罚款 OR 罚单 2026年12月25日",
+    "信用卡分期 费率调整 OR 下线 OR 贴息 2026年12月25日",
+    "site:huxiu.com \"本文来自微信公众号\" 信用卡 OR 消费金融 OR 分期 2026年12月"
    ],
    "cluster_rotation": [
-    "光大银行信用卡 华夏银行信用卡 广发银行信用卡 恒丰银行信用卡 浙商银行信用卡 公告 分期 2026年12月 [article]",
-    "中国政府网 中国银行业协会 中国消费者协会 信用卡 消费金融 2026年12月24日 [article]",
-    "金融监管总局 中国人民银行 中国互联网金融协会 通报 处罚 2026年12月24日 [article]",
-    "建设银行信用卡中心 575万元 罚单 信用卡分期资金管理 微信公众号 [article]",
-    "2026信用卡罚单榜 轻金融 9家信用卡中心 处罚 微信公众号 [article]"
+    "工银信用卡 农业银行信用卡 中国银行信用卡 龙卡信用卡 交通银行信用卡 邮储银行信用卡 公告 分期 2026年12月 [article]",
+    "招商银行信用卡 中信银行信用卡 浦发银行信用卡 兴业银行信用卡 民生银行信用卡 平安银行信用卡 公告 2026年12月25日 [article]",
+    "招联金融 马上消费金融 中邮消费金融 平安消费金融 京东消费金融 蚂蚁消费金融 2026年12月 公告 [article]",
+    "金融监管总局 中国人民银行 中国互联网金融协会 中国银行业协会 2026年12月25日 通报 处罚 [article]",
+    "消金界 新流财经 馨金融 零壹财经 移动支付网 信用卡 分期 2026年12月25日"
    ],
    "original_recovery": [
-    "\"筑牢风险防线 提振惠民消费\" \"交通银行信用卡中心数智化实践\" mp.weixin.qq.com OR 微信公众号",
-    "\"关于调整消费分期业务轻松还本产品偿还本金的公告\" mp.weixin.qq.com OR 微信公众号",
-    "\"2026信用卡罚单榜\" 轻金融 mp.weixin.qq.com OR 微信公众号",
-    "\"金融法草案三审稿\" 金融消费者 营销 mp.weixin.qq.com OR 微信公众号"
+    "\"理性分期避套路 不增负债不添忧\" mp.weixin.qq.com OR 微信公众号",
+    "\"信贷服务为节日消费加温\" mp.weixin.qq.com OR 微信公众号",
+    "\"信用卡中心行业观察\" \"2026\" \"罚单\" mp.weixin.qq.com OR 微信公众号",
+    "\"安阳监管分局行政处罚信息公示表\" 工商银行安阳分行 55万 mp.weixin.qq.com OR 微信公众号"
    ]
   },
   "unverified_snippet_fingerprints": [
    {
     "phase": "event_first",
-    "cluster": "财政贴息政策汇编",
-    "fingerprint": "bcfcd8d9c636",
-    "hint": "政策原文链接汇总/兴安盟文化旅游体育局"
+    "cluster": "卡中心行业观察2026信用卡罚单榜",
+    "fingerprint": "69b837849907",
+    "hint": "9家总行级卡中心11张机构罚单2128.27万元+责任人68万元=2196.27万元/建行575.27万元"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "国有大行卡中心簇·财联社",
+    "fingerprint": "6d3d2b1e1d09",
+    "hint": "六大行信用卡分期贴息执行细则/农行扩至专项分期/消费分期/预借现金分期/上限5000元"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "国有大行卡中心簇·央视新闻",
+    "fingerprint": "d562a2b1478c",
+    "hint": "六大行贴息执行要点/年化1个百分点/不超过折算年化利率50%"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "国有大行卡中心簇·央视新闻转载",
+    "fingerprint": "10622e536dd2",
+    "hint": "8月1日至12月31日/虚假消费追回贴息资金"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "国有大行卡中心簇·地方媒体转载",
+    "fingerprint": "e1b68186ad98",
+    "hint": "多数银行无需重签协议/谨防诈骗"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "国有大行卡中心簇·编辑版",
+    "fingerprint": "6207f68e2e20",
+    "hint": "信用卡分期贴息不需单独签协议"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "股份行卡中心簇·申卡清单",
+    "fingerprint": "ddb7f2dda8db",
+    "hint": "睡眠卡清理/信用卡数量较2022年三季度减少约1亿张"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "股份行卡中心簇·中信催收外包招标",
+    "fingerprint": "93a96dc460b2",
+    "hint": "特殊资产创新清收外包/2家供应商/深圳"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "股份行卡中心簇·中信属地催收征集",
+    "fingerprint": "9cd67255ff4e",
+    "hint": "2026-ZJKZX-082/49席及以上/2026-2029"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "股份行卡中心簇·积分兑换指南",
+    "fingerprint": "71f595e332db",
+    "hint": "15家银行积分规则对比/抵年费>航空里程"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "股份行卡中心簇·生日多倍积分汇总",
+    "fingerprint": "f80c41fe5682",
+    "hint": "招行生日10倍/交行生日当天5倍/各行上限"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "重点消金簇·催收合作机构梳理",
+    "fingerprint": "2d18fea70572",
+    "hint": "31家消金全员进入同业拆借市场/建信消金加入"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "重点消金簇·网络小贷及消金名单",
+    "fingerprint": "58f5d00ab294",
+    "hint": "18家正常经营网络小贷+31家持牌消金名单"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "重点消金簇·29家持牌消金名单",
+    "fingerprint": "94f4aac55aa0",
+    "hint": "综合年化IRR超24%不受司法保护"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "重点消金簇·57家机构名单",
+    "fingerprint": "6a1f553860eb",
+    "hint": "31家持牌消金+26家网络小贷/监管清退提示"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "重点消金簇·30家持牌消金基本信息",
+    "fingerprint": "b1db5132f578",
+    "hint": "上银消费金融/额度最高20万"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "监管协会簇·安永二季度监管政策分析",
+    "fingerprint": "90ad04080c59",
+    "hint": "二季度各监管机构政策与银行业处罚统计"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "监管协会簇·健全金融机构治理实施意见",
+    "fingerprint": "8359298037b2",
+    "hint": "金发〔2026〕4号/9部分22条/2029年目标"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "监管协会簇·理性分期风险提示及投诉办法",
+    "fingerprint": "4bf200b5b8d7",
+    "hint": "金融消费投诉调解中心/中消协/互金协会/2026年第6号令"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "监管协会簇·安永三季度监管政策分析",
+    "fingerprint": "3821e3e864fe",
+    "hint": "三季度各监管机构政策与银行业处罚统计"
+   },
+   {
+    "phase": "cluster_rotation",
+    "cluster": "监管协会簇·央视新闻治理实施意见",
+    "fingerprint": "377e94792673",
+    "hint": "四部门22条措施/严惩违法违规"
    },
    {
     "phase": "original_recovery",
-    "cluster": "交行卡中心精确标题",
-    "fingerprint": "3126b1ce3a81",
-    "hint": "黑产线索3894条/破案6起/贴息自动适用5000元"
+    "cluster": "理性分期避套路·转载1",
+    "fingerprint": "ba1b701ba72f",
+    "hint": "7599元手机分期本息8529元/回收5130元/来源国家金融监督管理总局"
    },
    {
     "phase": "original_recovery",
-    "cluster": "华夏卡中心精确标题",
-    "fingerprint": "c9a46ab4a33c",
-    "hint": "4期及以上延迟期还本比例5%→2%/末期85%→94%"
+    "cluster": "理性分期避套路·邮储深圳分行",
+    "fingerprint": "14deb70385b2",
+    "hint": "2026年金融教育宣传周漫画版/分期购套路"
    },
    {
     "phase": "original_recovery",
-    "cluster": "金融法草案精确标题",
-    "fingerprint": "151500d4c070",
-    "hint": "金融产品和服务营销/格式条款/分类保护"
+    "cluster": "理性分期避套路·正信银行转载",
+    "fingerprint": "41b044ec8c85",
+    "hint": "每月近300元会员费/一键勾选协议"
    }
   ],
   "unverified_discoveries": {
-   "total": 4,
-   "hidden_title_or_link": 4,
+   "total": 24,
+   "hidden_title_or_link": 24,
    "verification_page": 0,
-   "reason": "内置检索隐藏标题与原文链接4条（已核验成功并找回的1条时代周报隐藏片段不重复计入）；不计入抓到/过锚词/线索"
+   "reason": "内置公众号文章检索稳定隐藏标题与mp.weixin.qq.com原文链接；精确标题找回亦未返回可打开原文链接；本轮无验证页失败"
   },
   "original_link_verification": {
    "success": 1,
@@ -1127,53 +1248,42 @@
    "items": [
     {
      "title": "2026年银行业罚没超20亿元！11家银行领“千万级”罚单，24人被终身禁业",
-     "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjEyODE4MA%3D%3D&mid=2653353355&idx=3&sn=048fd62cd7625107362623228ec5d7f7&chksm=bc833dd6efe29866b2b24375edf673701067c17f3debc005332bd815269f36f6d13be1d23962#rd",
-     "account": "时代周报",
-     "account_biz": "MjM5MjEyODE4MA==",
+     "source": "时代周报",
      "published_at": "2026-12-23 11:42",
-     "in_window": false,
-     "is_seed_account": false,
-     "funnel_result": "anchor_pass(罚单) / hard_exclude 0 / non_activity / score 70 (base40 + 信号词监管,罚没 30 + 来源行业垂直媒体 0 - 软排除0) / level 橙(判断不清降一级) / 模块政策法规 / 主线policy;corp",
-     "gate_result": "blocked_by_§5.5_coverage_0_of_31_and_out_of_3h_window",
-     "note": "经虎嗅网公开转载页找回原文链接，WebFetch核验标题/来源账号/发布日成功；不写主表与raw，计入抓到1、过锚词1、剔除1（门禁拦截单列）、入库0、线索0"
+     "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjEyODE4MA%3D%3D&mid=2653353355&idx=3&sn=048fd62cd7625107362623228ec5d7f7&chksm=bc833dd6efe29866b2b24375edf673701067c17f3debc005332bd815269f36f6d13be1d23962#rd",
+     "five_step": "标题锚词「罚单」过闸→硬排除0→非活动类→基础40+信号词(监管、罚没)30+来源权重(行业垂直媒体)0−软排除0=70≥60→政策法规/policy;corp/橙级（年度回顾统计且非一手监管公告，判断不清降一级）",
+     "gate": "窗外（本轮P1窗口2026-12-25 04:56-07:56）、非种子号、§5.5覆盖率0/31<50%触发§6质量门禁，未入主表与raw",
+     "note": "经虎嗅公开转载页找回原文链接并WebFetch核验成功；与上轮23:54班次为同一条已核验原文，本轮不重复入库"
     }
    ]
   },
   "high_value_unverified": [
    {
-    "title": "2026信用卡罚单榜（以信用卡中心为被罚主体32张2305.77万元、非中心主体26张3836.82万元，建行信用卡中心575.27万元、中信银行1140万元）",
-    "source_url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-21/doc-inkewzhu1249185.shtml",
-    "source_name": "轻金融（新浪财经公开转载）",
-    "published_at": "2026-12-21",
-    "event_type": "行业级监管处罚总量与结构数据拐点",
-    "reason": "覆盖全年信用卡中心罚单总量/金额与分期资金用途、催收外包、资产质量分类等重灾区，红/橙级潜力；精确标题检索未找到可核验mp.weixin.qq.com原文链接，不进主表/raw/过锚词/线索"
+    "title": "国家金融监督管理总局上海监管局行政处罚信息公开表(沪金罚决字〔2026〕256-268号)：中国光大银行上海分行及6家支行机构合计罚款230万元，多名责任人双罚",
+    "source_url": "https://www.nfra.gov.cn/nfra/#/cn/article/4293/1283843",
+    "source_name": "国家金融监督管理总局上海监管局",
+    "published_at": "2026-12-23",
+    "event_type": "监管处罚/通报（含金额与双罚）",
+    "reason": "红/橙级潜力：一手监管处罚公开表，涉个人贷款管理严重违反审慎经营规则及机构230万元罚款；仅有一手官方公开网页，未找到可核验微信原文链接（上轮已以中国经济网转载链接留痕，本轮补记官网链接）"
    },
    {
-    "title": "金融法草案三审稿将提请审议 加强对推介、提供金融产品和服务行为的规范",
-    "source_url": "https://www.cls.cn/detail/2571827",
-    "source_name": "财联社（全国人大常委会法工委记者会公开报道）",
+    "title": "国家金融监督管理总局安阳监管分局行政处罚信息公示表(安金罚决字〔2026〕66-71号)：工商银行安阳分行罚款55万元，涉服务收费质价不符、贷款审查严重不尽职",
+    "source_url": "https://www.nfra.gov.cn/nfra/#/cn/article/4293/1283972",
+    "source_name": "国家金融监督管理总局安阳监管分局（河南监管局）",
     "published_at": "2026-12-24",
-    "event_type": "行业级规则变化（法律草案三审）",
-    "reason": "拟对格式条款、客户适当性管理、金融产品和服务营销、互联网金融活动作出规范，直接影响信用卡分期营销与息费披露；仅找到隐藏微信片段，无可核验原文链接"
+    "event_type": "监管处罚/通报（含金额）",
+    "reason": "橙级潜力：监管公示处罚含金额与5名责任人警告；仅有一手官方及媒体公开网页，未找到可核验微信原文链接"
    },
    {
-    "title": "光大银行上海分行及6家支行齐被罚 涉个人贷款管理等违规（沪金罚决字〔2026〕256-267号，机构合计罚款230万元）",
-    "source_url": "https://finance.ce.cn/bank12/scroll/202612/t20261224_3340844.shtml",
-    "source_name": "中国经济网（引国家金融监督管理总局上海监管局公开表）",
+    "title": "国家金融监督管理总局庆阳监管分局行政处罚信息公示表(庆金监行处〔2026〕101号)：交通银行庆阳分行罚款30万元，涉个人贷款管理不审慎",
+    "source_url": "https://www.nfra.gov.cn/nfra/#/cn/article/4293/1283975",
+    "source_name": "国家金融监督管理总局庆阳监管分局（甘肃监管局）",
     "published_at": "2026-12-24",
-    "event_type": "监管处罚点名（含金额）",
-    "reason": "个人贷款管理严重违反审慎经营规则等，涉零售信贷合规红线；无微信公众号原文链接"
-   },
-   {
-    "title": "筑牢风险防线 提振惠民消费——交通银行信用卡中心数智化实践",
-    "source_url": "https://finance.sina.com.cn/money/bank/2026-12-24/doc-inkfezqh7446790.shtml",
-    "source_name": "中国银行保险报（新浪财经公开转载）",
-    "published_at": "2026-12-24",
-    "event_type": "行业级贴息政策落地执行口径示范",
-    "reason": "明确信用卡分期贴息新政“政策落地即享、红利入账无感”、年度上限5000元及存量补签口径，并披露黑产线索3894条/破案6起；微信原文标题与链接隐藏，按判断不清降一级记橙级潜力"
+    "event_type": "监管处罚/通报（含金额）",
+    "reason": "橙级潜力：监管公示处罚含金额与2名责任人警告；仅有一手官方公开网页，未找到可核验微信原文链接"
    }
   ],
-  "scanned_accounts": 13,
+  "scanned_accounts": 27,
   "p1_target_accounts": 31,
   "p2_target_accounts": 0,
   "seed_accounts": 98,
@@ -1182,21 +1292,11 @@
    "金融监管总局",
    "中国人民银行",
    "中国互联网金融协会",
-   "中国政府网",
-   "中国银行业协会",
-   "中国消费者协会",
-   "光大银行信用卡",
-   "华夏银行信用卡",
-   "广发银行信用卡",
-   "恒丰银行信用卡",
-   "浙商银行信用卡",
-   "龙卡信用卡",
-   "交通银行信用卡"
-  ],
-  "unqueried_p1_accounts": [
    "工银信用卡",
    "农业银行信用卡",
    "中国银行信用卡",
+   "龙卡信用卡",
+   "交通银行信用卡",
    "邮储银行信用卡",
    "招商银行信用卡",
    "中信银行信用卡",
@@ -1210,8 +1310,25 @@
    "平安消费金融",
    "京东消费金融",
    "蚂蚁消费金融",
+   "中国银行业协会"
+  ],
+  "queried_p2_accounts_probe": [
+   "消金界",
+   "新流财经",
+   "馨金融",
+   "零壹财经",
+   "移动支付网"
+  ],
+  "unqueried_p1_accounts": [
+   "光大银行信用卡",
+   "华夏银行信用卡",
+   "广发银行信用卡",
+   "恒丰银行信用卡",
+   "浙商银行信用卡",
+   "中国政府网",
    "国家外汇管理局",
-   "中国证券监督管理委员会"
+   "中国证券监督管理委员会",
+   "中国消费者协会"
   ],
   "failed_accounts": [
    "工银信用卡",
@@ -1225,10 +1342,10 @@
    "浦发银行信用卡",
    "兴业银行信用卡",
    "民生银行信用卡",
+   "平安银行信用卡",
    "光大银行信用卡",
    "华夏银行信用卡",
    "广发银行信用卡",
-   "平安银行信用卡",
    "恒丰银行信用卡",
    "浙商银行信用卡",
    "招联金融",
@@ -1246,7 +1363,7 @@
    "中国证券监督管理委员会",
    "中国消费者协会"
   ],
-  "accounting": "剔除1(§5.5/§6门禁拦截，非五步漏斗语义剔除) + 入库0 + 线索0 = 过锚词1；抓到条数1；未核验发现4与高价值未核验事件4均不计入三字段",
+  "accounting": "剔除1(§5.5/§6门禁拦截，非五步漏斗语义剔除) + 入库0 + 线索0 = 过锚词1；抓到条数1；未核验发现24与高价值未核验事件3均不计入三字段",
   "module_distribution": {
    "政策法规": 1,
    "消费信贷": 0,
