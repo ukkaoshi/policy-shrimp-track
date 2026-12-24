@@ -1,1 +1,1091 @@
-{"updated":"2026-12-22","accounts":[{"name":"工银信用卡","biz":"MzIwNDM5OTg3Mw==","type":"卡中心官微","priority":"P1","last_ok":"2026-12-17 17:48","fails":0,"note":"显示名已确认映射为“中国工商银行信用卡”，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"农业银行信用卡","biz":"MjM5OTA5ODE0MA==","type":"卡中心官微","priority":"P1","last_ok":"2026-12-19 09:00:00","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"中国银行信用卡","biz":"MjM5MDcxNzI3NA==","type":"卡中心官微","priority":"P1","last_ok":"2026-12-18 15:07","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"龙卡信用卡","biz":"MzA4NTI1ODUyOA==","type":"卡中心官微","priority":"P1","last_ok":"2026-12-18 17:12:06","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"交通银行信用卡","biz":"MzI5OTE4NDc3Mw==","type":"卡中心官微","priority":"P1","last_ok":"2026-12-18 11:24:19","fails":0,"note":"显示名已确认映射为“交通银行”，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"邮储银行信用卡","biz":"MjM5ODIwNTM2OQ==","type":"卡中心官微","priority":"P1","last_ok":"2026-12-17 15:12","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"招商银行信用卡","biz":"MjEzMDIzNzAwMA==","type":"卡中心官微","priority":"P1","last_ok":"2026-12-18 08:00","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"中信银行信用卡","biz":"","type":"卡中心官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"浦发银行信用卡","biz":"","type":"卡中心官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"兴业银行信用卡","biz":"","type":"卡中心官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"民生银行信用卡","biz":"","type":"卡中心官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"光大银行信用卡","biz":"","type":"卡中心官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"华夏银行信用卡","biz":"","type":"卡中心官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"广发银行信用卡","biz":"MjM5NTc2NTQ4MA==","type":"卡中心官微","priority":"P1","last_ok":"2026-12-17 18:04:07","fails":0,"note":"显示名已确认映射为“广发信用卡”，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"平安银行信用卡","biz":"MjM5NzA4MzI0MA==","type":"卡中心官微","priority":"P1","last_ok":"2026-12-16 23:03:47","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"恒丰银行信用卡","biz":"","type":"卡中心官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"浙商银行信用卡","biz":"","type":"卡中心官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"北京银行信用卡","biz":"","type":"卡中心官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"上海银行信用卡","biz":"","type":"卡中心官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"宁波银行信用卡","biz":"","type":"卡中心官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中国工商银行客户服务","biz":"","type":"银行个贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中国建设银行","biz":"MjM5MTA4Mzc2MQ==","type":"银行个贷官微","priority":"P2","last_ok":"2026-12-17 14:42:14","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"招商银行","biz":"","type":"银行个贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"平安口袋银行","biz":"","type":"银行个贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中国银行微银行","biz":"","type":"银行个贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"交通银行微银行","biz":"","type":"银行个贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"招联金融","biz":"","type":"持牌消金官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"马上消费金融","biz":"","type":"持牌消金官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中邮消费金融","biz":"","type":"持牌消金官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"北银消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"平安消费金融","biz":"","type":"持牌消金官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"湖北消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"幸福消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"京东消费金融","biz":"","type":"持牌消金官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"锦程消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"长银消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"唯品富邦消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中银消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"苏银凯基消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"阳光消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"蚂蚁消费金融","biz":"","type":"持牌消金官微","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"小米消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"哈银消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"盛银消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"晋商消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"蒙商消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"金美信消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中信消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"兴业消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"海尔消费金融","biz":"MzAxNzI1NjUxNA==","type":"持牌消金官微","priority":"P2","last_ok":"2026-12-15 17:27:40","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"长银五八消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"杭银消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"尚诚消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中原消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"宁银消费金融","biz":"","type":"持牌消金官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"京东金融","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"支付宝","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"蚂蚁集团","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"美团金融","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"抖音支付","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"度小满金融","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"奇富科技","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"乐信","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"信也科技","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"小赢科技","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"嘉银金科","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"维信金科","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"携程金融","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"去哪儿金融","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"萨摩耶数科","biz":"","type":"平台助贷官微","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"消金界","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"新流财经","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"馨金融","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"零壹财经","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"移动支付网","biz":"MjM5MTQ0NDEwMA==","type":"行业垂直媒体","priority":"P2","last_ok":"2026-12-18 18:35","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"支付百科","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"第一消费金融","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"消金社","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"十字财经","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"镭射财经","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"银行科技研究社","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"周观新金融","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"Fintech圈子","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"财经五月花","biz":"","type":"行业垂直媒体","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中国人民银行","biz":"Mzk0NDAwMDExMA==","type":"监管协会政务号","priority":"P1","last_ok":"2026-12-19 15:04:12","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"金融监管总局","biz":"MzIzOTAzMzkyNg==","type":"监管协会政务号","priority":"P1","last_ok":"2026-12-18 18:19","fails":0,"note":"显示名已确认映射为“国家金融监督管理总局”，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"中国政府网","biz":"MzA4MDA0MzcwMA==","type":"监管协会政务号","priority":"P1","last_ok":"2026-12-21 09:49","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"中国银行业协会","biz":"","type":"监管协会政务号","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中国互联网金融协会","biz":"","type":"监管协会政务号","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"国家外汇管理局","biz":"MzA3Mjk2OTUyMA==","type":"监管协会政务号","priority":"P1","last_ok":"2026-12-18 19:18:03","fails":0,"note":"显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"},{"name":"中国证券监督管理委员会","biz":"","type":"监管协会政务号","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中国消费者协会","biz":"","type":"监管协会政务号","priority":"P1","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"招商银行研究院","biz":"","type":"研究机构","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中国银行研究院","biz":"","type":"研究机构","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"国家金融与发展实验室","biz":"","type":"研究机构","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"中金点睛","biz":"","type":"研究机构","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"华泰证券研究所","biz":"","type":"研究机构","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"国信证券金融研究","biz":"","type":"研究机构","priority":"P2","last_ok":null,"fails":1,"note":"未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"},{"name":"财经杂志","biz":"MjM5NDU5NTM4MQ==","type":"财经媒体（清单外增补）","priority":"清单外","last_ok":"2026-12-20 17:23:45","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"金融时报","biz":"MzI5MjE1ODM5Mw==","type":"行业媒体（清单外增补）","priority":"清单外","last_ok":"2026-12-18 17:34","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"贸易金融","biz":"MjM5NzY5MDUwNA==","type":"行业媒体（清单外增补）","priority":"清单外","last_ok":"2026-12-21 11:20","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"POS圈支付网","biz":"MzI3MDA5NjgzOQ==","type":"支付垂直媒体（清单外增补）","priority":"清单外","last_ok":"2026-12-19 11:24","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"第一财经资讯","biz":"MTU1OTI4NDM4MQ==","type":"财经媒体（清单外增补）","priority":"清单外","last_ok":"2026-12-17 08:14:40","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"21世纪经济报道","biz":"MjI3Njc0NTk4MQ==","type":"财经媒体（清单外增补）","priority":"清单外","last_ok":"2026-12-21 09:09","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"柒零叁网","biz":"MjM5NTAxMTk2MA==","type":"地方财经媒体（清单外增补）","priority":"清单外","last_ok":"2026-12-19 10:38","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"成于微言","biz":"MzA3ODE2MTYwMg==","type":"行业自媒体（清单外增补）","priority":"清单外","last_ok":"2026-12-18 19:34","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"中国银联95516","biz":"MjM5NDg0Mzc5NA==","type":"支付机构官微（清单外增补）","priority":"清单外","last_ok":"2026-12-18 16:00","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"工行广州","biz":"MzAwNzM2NjY1Mg==","type":"银行分行官微（清单外增补）","priority":"清单外","last_ok":"2026-12-18 16:08:42","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"北京农商银行e服务","biz":"MzA4MDIxMTkwNA==","type":"银行官微（清单外增补）","priority":"清单外","last_ok":"2026-12-18 08:40","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"浙江农信信用卡","biz":"MzA3MTI4MzQyNA==","type":"农信卡官微（清单外增补）","priority":"清单外","last_ok":"2026-12-17 17:04:46","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"农行商户服务","biz":"MzUyNDE2ODg4NA==","type":"银行商户服务号（清单外增补）","priority":"清单外","last_ok":"2026-12-19 08:00:00","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"江苏辖区农商银行","biz":"MzA5MTU5OTAzNw==","type":"农商银行官微（清单外增补）","priority":"清单外","last_ok":"2026-12-18 17:13:16","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"爱卡爱羊毛","biz":"MzA4NjM0NzYzMQ==","type":"卡圈垂直号（清单外增补）","priority":"清单外","last_ok":"2026-12-15 15:06:35","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"落落说卡","biz":"MzA3OTM1MzIzNQ==","type":"卡圈垂直号（清单外增补）","priority":"清单外","last_ok":"2026-12-15 12:02:36","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"},{"name":"聪明旅行","biz":"MzIyMDM0OTIzNg==","type":"卡圈垂直号（清单外增补）","priority":"清单外","last_ok":"2026-12-18 15:06:58","fails":0,"seed":false,"note":"按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"}],"rules_version":"v1.4"}
+{
+ "updated": "2026-12-24",
+ "accounts": [
+  {
+   "name": "工银信用卡",
+   "biz": "MzIwNDM5OTg3Mw==",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": "2026-12-17 17:48",
+   "fails": 0,
+   "note": "显示名已确认映射为“中国工商银行信用卡”，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "农业银行信用卡",
+   "biz": "MjM5OTA5ODE0MA==",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": "2026-12-19 09:00:00",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "中国银行信用卡",
+   "biz": "MjM5MDcxNzI3NA==",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": "2026-12-18 15:07",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "龙卡信用卡",
+   "biz": "MzA4NTI1ODUyOA==",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": "2026-12-18 17:12:06",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "交通银行信用卡",
+   "biz": "MzI5OTE4NDc3Mw==",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": "2026-12-18 11:24:19",
+   "fails": 0,
+   "note": "显示名已确认映射为“交通银行”，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "邮储银行信用卡",
+   "biz": "MjM5ODIwNTM2OQ==",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": "2026-12-17 15:12",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "招商银行信用卡",
+   "biz": "MjEzMDIzNzAwMA==",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": "2026-12-18 08:00",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "中信银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "浦发银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "兴业银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "民生银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "光大银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "华夏银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "广发银行信用卡",
+   "biz": "MjM5NTc2NTQ4MA==",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": "2026-12-17 18:04:07",
+   "fails": 0,
+   "note": "显示名已确认映射为“广发信用卡”，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "平安银行信用卡",
+   "biz": "MjM5NzA4MzI0MA==",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": "2026-12-16 23:03:47",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "恒丰银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "浙商银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "北京银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "上海银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "宁波银行信用卡",
+   "biz": "",
+   "type": "卡中心官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中国工商银行客户服务",
+   "biz": "",
+   "type": "银行个贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中国建设银行",
+   "biz": "MjM5MTA4Mzc2MQ==",
+   "type": "银行个贷官微",
+   "priority": "P2",
+   "last_ok": "2026-12-17 14:42:14",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "招商银行",
+   "biz": "",
+   "type": "银行个贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "平安口袋银行",
+   "biz": "",
+   "type": "银行个贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中国银行微银行",
+   "biz": "",
+   "type": "银行个贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "交通银行微银行",
+   "biz": "",
+   "type": "银行个贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "招联金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "马上消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中邮消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "北银消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "平安消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "湖北消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "幸福消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "京东消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "锦程消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "长银消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "唯品富邦消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中银消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "苏银凯基消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "阳光消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "蚂蚁消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "小米消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "哈银消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "盛银消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "晋商消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "蒙商消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "金美信消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中信消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "兴业消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "海尔消费金融",
+   "biz": "MzAxNzI1NjUxNA==",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": "2026-12-15 17:27:40",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "长银五八消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "杭银消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "尚诚消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中原消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "宁银消费金融",
+   "biz": "",
+   "type": "持牌消金官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "京东金融",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "支付宝",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "蚂蚁集团",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "美团金融",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "抖音支付",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "度小满金融",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "奇富科技",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "乐信",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "信也科技",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "小赢科技",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "嘉银金科",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "维信金科",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "携程金融",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "去哪儿金融",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "萨摩耶数科",
+   "biz": "",
+   "type": "平台助贷官微",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "消金界",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "新流财经",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "馨金融",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "零壹财经",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "移动支付网",
+   "biz": "MjM5MTQ0NDEwMA==",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": "2026-12-18 18:35",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "支付百科",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "第一消费金融",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "消金社",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "十字财经",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "镭射财经",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "银行科技研究社",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "周观新金融",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "Fintech圈子",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "财经五月花",
+   "biz": "",
+   "type": "行业垂直媒体",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中国人民银行",
+   "biz": "Mzk0NDAwMDExMA==",
+   "type": "监管协会政务号",
+   "priority": "P1",
+   "last_ok": "2026-12-19 15:04:12",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "金融监管总局",
+   "biz": "MzIzOTAzMzkyNg==",
+   "type": "监管协会政务号",
+   "priority": "P1",
+   "last_ok": "2026-12-18 18:19",
+   "fails": 0,
+   "note": "显示名已确认映射为“国家金融监督管理总局”，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "中国政府网",
+   "biz": "MzA4MDA0MzcwMA==",
+   "type": "监管协会政务号",
+   "priority": "P1",
+   "last_ok": "2026-12-21 09:49",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "中国银行业协会",
+   "biz": "",
+   "type": "监管协会政务号",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中国互联网金融协会",
+   "biz": "",
+   "type": "监管协会政务号",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "国家外汇管理局",
+   "biz": "MzA3Mjk2OTUyMA==",
+   "type": "监管协会政务号",
+   "priority": "P1",
+   "last_ok": "2026-12-18 19:18:03",
+   "fails": 0,
+   "note": "显示名精确匹配，biz 由真实文章页校验；仅热门检索覆盖，非逐号翻页"
+  },
+  {
+   "name": "中国证券监督管理委员会",
+   "biz": "",
+   "type": "监管协会政务号",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中国消费者协会",
+   "biz": "",
+   "type": "监管协会政务号",
+   "priority": "P1",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "招商银行研究院",
+   "biz": "",
+   "type": "研究机构",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中国银行研究院",
+   "biz": "",
+   "type": "研究机构",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "国家金融与发展实验室",
+   "biz": "",
+   "type": "研究机构",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "中金点睛",
+   "biz": "",
+   "type": "研究机构",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "华泰证券研究所",
+   "biz": "",
+   "type": "研究机构",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "国信证券金融研究",
+   "biz": "",
+   "type": "研究机构",
+   "priority": "P2",
+   "last_ok": null,
+   "fails": 1,
+   "note": "未获取（免费档无法逐号翻页；热门检索未覆盖；未绕过验证/限频）"
+  },
+  {
+   "name": "财经杂志",
+   "biz": "MjM5NDU5NTM4MQ==",
+   "type": "财经媒体（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-20 17:23:45",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "金融时报",
+   "biz": "MzI5MjE1ODM5Mw==",
+   "type": "行业媒体（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-18 17:34",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "贸易金融",
+   "biz": "MjM5NzY5MDUwNA==",
+   "type": "行业媒体（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-21 11:20",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "POS圈支付网",
+   "biz": "MzI3MDA5NjgzOQ==",
+   "type": "支付垂直媒体（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-19 11:24",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "第一财经资讯",
+   "biz": "MTU1OTI4NDM4MQ==",
+   "type": "财经媒体（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-17 08:14:40",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "21世纪经济报道",
+   "biz": "MjI3Njc0NTk4MQ==",
+   "type": "财经媒体（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-21 09:09",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "柒零叁网",
+   "biz": "MjM5NTAxMTk2MA==",
+   "type": "地方财经媒体（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-19 10:38",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "成于微言",
+   "biz": "MzA3ODE2MTYwMg==",
+   "type": "行业自媒体（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-18 19:34",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "中国银联95516",
+   "biz": "MjM5NDg0Mzc5NA==",
+   "type": "支付机构官微（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-18 16:00",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "工行广州",
+   "biz": "MzAwNzM2NjY1Mg==",
+   "type": "银行分行官微（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-18 16:08:42",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "北京农商银行e服务",
+   "biz": "MzA4MDIxMTkwNA==",
+   "type": "银行官微（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-18 08:40",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "浙江农信信用卡",
+   "biz": "MzA3MTI4MzQyNA==",
+   "type": "农信卡官微（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-17 17:04:46",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "农行商户服务",
+   "biz": "MzUyNDE2ODg4NA==",
+   "type": "银行商户服务号（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-19 08:00:00",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "江苏辖区农商银行",
+   "biz": "MzA5MTU5OTAzNw==",
+   "type": "农商银行官微（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-18 17:13:16",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "爱卡爱羊毛",
+   "biz": "MzA4NjM0NzYzMQ==",
+   "type": "卡圈垂直号（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-15 15:06:35",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "落落说卡",
+   "biz": "MzA3OTM1MzIzNQ==",
+   "type": "卡圈垂直号（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-15 12:02:36",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  },
+  {
+   "name": "聪明旅行",
+   "biz": "MzIyMDM0OTIzNg==",
+   "type": "卡圈垂直号（清单外增补）",
+   "priority": "清单外",
+   "last_ok": "2026-12-18 15:06:58",
+   "fails": 0,
+   "seed": false,
+   "note": "按§3.3清单外增补；biz由真实文章页校验，非种子号，不顶替任何种子账号"
+  }
+ ],
+ "rules_version": "v1.4",
+ "last_run": {
+  "date": "2026-12-24",
+  "shift": "22:05",
+  "shift_type": "P1",
+  "status": "blocked_hidden_original_links",
+  "channel": "WorkBuddy built-in WebSearch (article+web) + WebFetch verification; AgentEarth disabled",
+  "searches_total": 19,
+  "searches_article": 8,
+  "searches_web": 11,
+  "webfetch_calls": 3,
+  "leads_hidden_links": 45,
+  "verified_original_links_blocked_by_captcha": 1,
+  "verified_original_links_in_window": 0,
+  "scanned_accounts": 31,
+  "p1_target_accounts": 31,
+  "p2_target_accounts": 0,
+  "seed_accounts": 98,
+  "seed_coverage": "0/31 (0.0%) P1; 0/98 (0.0%) all",
+  "failed_accounts": [],
+  "uncovered_p1_count": 31,
+  "accounting": "剔除0 + 入库0 + 线索46 = 过锚词46",
+  "module_distribution": {
+   "政策法规": 0,
+   "消费信贷": 0,
+   "信用卡": 0,
+   "支付收单": 0,
+   "宏观经济": 0,
+   "AI赋能": 0
+  },
+  "failure_reason": "内置检索隐藏标题/原文链接；唯一展开的真实原文链接WebFetch触发环境异常验证页无法核验且不在窗口；§5.5覆盖率0/31<50%门禁，本轮不进主表，交空表+明确失败原因，无编造条目",
+  "push_status": "pending_403",
+  "push_reason": "mcp__github__push_files 403 Resource not accessible by integration（Git Trees/Contents 写权限缺失），未绕过权限"
+ }
+}
